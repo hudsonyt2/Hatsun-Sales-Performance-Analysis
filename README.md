@@ -36,7 +36,7 @@ This project focuses on analyzing Hatsun sales performance using Microsoft Power
 
 &#x20;**Dashboard Preview**
 
-
+![Hatsun Sales Dashboard](Dashboard_Screenshot.png)
 
 &#x20;**Key Features**
 
